@@ -1,0 +1,46 @@
+{
+  "name": "@rain-man/placement",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rainmansh/placement.git"
+  },
+  "sideEffects": false,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "lint": "eslint . --max-warnings 0",
+    "check-types": "tsc --noEmit",
+    "test": "node --import tsx --test src/*.test.ts"
+  },
+  "dependencies": {
+    "@rain-man/schema": "0.1.0"
+  },
+  "devDependencies": {
+    "@rain-man/eslint-config": "0.1.0",
+    "@rain-man/typescript-config": "0.1.0",
+    "@types/node": "26.6.5",
+    "eslint": "10.13.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  },
+  "publishConfig": {
+    "access": "public",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ]
+}
